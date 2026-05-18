@@ -1,8 +1,8 @@
-# RainIQ
+# Jal Sanchay Tracker
 
 > *"Every drop, counted."*
 
-**RainIQ** is an Android app that transforms rainwater harvesting from a passive, untracked activity into a data-driven, measurable habit. It helps households log daily rainfall, calculate actual water harvested using a verified engineering formula, visualize savings through an animated water tank, and get AI-powered tips via Google Gemini.
+**Jal Sanchay Tracker** is an Android app that transforms rainwater harvesting from a passive, untracked activity into a data-driven, measurable habit. It helps households log daily rainfall, calculate actual water harvested using a verified engineering formula, visualize savings through an animated water tank, and get AI-powered tips via Google Gemini.
 
 ---
 
